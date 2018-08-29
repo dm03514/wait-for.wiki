@@ -1,6 +1,6 @@
 Protocols
 - TCP/UDP
-- HTTP
+- [HTTP](https://github.com/dm03514/wait-for/wiki/HTTP)
 
 Applications
 - MySQL
