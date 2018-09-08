@@ -11,3 +11,8 @@ OPTIONS:
    --password value, -p value  redis password
    --db value                  redis db to connect to (default: 0)
 ```
+
+### Success
+
+
+### Timeout
